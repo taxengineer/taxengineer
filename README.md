@@ -1,5 +1,15 @@
 ## Hi there 👋
 
+🔭 I’m currently working on an online shop and on growing from tax professional to tax engineer.
+
+🌱 I’m currently learning CS50, C, programming fundamentals, Git, backend development, and AI engineering basics.
+
+👯 I’m looking to collaborate on beginner-friendly coding projects, practical web projects, and AI-related ideas.
+
+🤔 I’m looking for help with writing cleaner code, understanding software architecture, and improving my problem-solving skills.
+
+💬 Ask me about tax-related software ideas, and learning to code as a beginner.
+
 <!--
 **taxengineer/taxengineer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
